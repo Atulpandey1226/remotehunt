@@ -11,8 +11,8 @@ contact:
       url: mailto:atul1226@hotmail.com
   - - text: linkedin.com/in/atul-pandey-18b718353
       url: https://www.linkedin.com/in/atul-pandey-18b718353/
-    - text: github.com/22f2000145
-      url: https://github.com/22f2000145
+    - text: github.com/Atulpandey1226
+      url: https://github.com/Atulpandey1226
     - text: atul1226.in
       url: https://atul1226.in/
 
@@ -40,7 +40,7 @@ experience:
     where: Remote
     bullets:
       - "**Power BI dashboards:** delivered 3 Power BI dashboards that track clients' business metrics."
-      - "**VoiceShop** (TypeScript, Node.js, PostgreSQL, Playwright; [GitHub](https://github.com/22f2000145/voiceshop)): voice-first billing, khata and stock app for kirana shops. Turns spoken Hindi into bills, sends WhatsApp receipts and reminders, and reads bill photos with LLMs. **389 automated tests** with CI."
+      - "**VoiceShop** (TypeScript, Node.js, PostgreSQL, Playwright; [GitHub](https://github.com/Atulpandey1226/voiceshop)): voice-first billing, khata and stock app for kirana shops. Turns spoken Hindi into bills, sends WhatsApp receipts and reminders, and reads bill photos with LLMs. **389 automated tests** with CI."
       - "**Photo Se Dukaan** (Gemini Vision, Vercel; [live](https://photo-se-dukaan.vercel.app/)): Hindi web app that turns a product photo into a ready-to-send WhatsApp catalogue entry. Serverless API with AI-provider fallback."
   - org: Vanel Tech India Pvt. Ltd.
     role: Data Scraping & ETL Intern
@@ -74,23 +74,23 @@ experience:
 projects:
   - name: Comment Category Prediction
     tech: Python, LightGBM, scikit-learn, pandas
-    url: https://github.com/22f2000145/Comment-Category-Prediction-using-ML
+    url: https://github.com/Atulpandey1226/Comment-Category-Prediction-using-ML
     bullets:
       - "Built an end-to-end multi-class classification pipeline on ~198K rows of text and numerical data; engineered temporal and word/char TF-IDF features; reached **0.835 Macro F1** with LightGBM (vs. 0.82 Logistic Regression, 0.79 SGD)."
       - Found severe class imbalance (~55% vs 4%) and ~73% missing demographic data via EDA; dropped unreliable columns; vote counts were the strongest predictors.
   - name: Operational Efficiency Optimization
     tech: Python, MS Excel
-    url: https://github.com/22f2000145/Capstone_project
+    url: https://github.com/Atulpandey1226/Capstone_project
     bullets:
       - Analysed sales and inventory data to diagnose profit stagnation; presented inventory-utilisation strategies to stakeholders.
   - name: Trekking Management System
     tech: Flask, Vue.js, Celery, Redis, SQLAlchemy
-    url: https://github.com/22f2000145/Trekking-Management-System-V2
+    url: https://github.com/Atulpandey1226/Trekking-Management-System-V2
     bullets:
       - "Role-based app (Trekker, Guide, Admin): Flask-RESTful API + Vue.js, Redis caching with auto-invalidation, Celery jobs for CSV exports and alerts."
   - name: Hospital Management System
     tech: Flask, SQLAlchemy, Bootstrap
-    url: https://github.com/22f2000145/hospital-management-system-v1
+    url: https://github.com/Atulpandey1226/hospital-management-system-v1
     bullets:
       - Role-based system (Admin, Doctor, Patient) with time-slot conflict checks that prevent double-booked appointments.
 
